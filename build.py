@@ -285,9 +285,10 @@ def publications(lang):
     out = []
     for p in pubs:
         link = f'<a href="{e(p["url"])}" rel="noopener">{e(t["pub_read"])}</a>' if p.get("url") else ""
+        award = f'<p class="pub-award">{e(p["award_" + lang])}</p>' if p.get("award_" + lang) else ""
         out.append(f'<li class="pub"><p class="pub-meta">{e(p.get("type_" + lang, ""))}, {e(str(p.get("year", "")))}</p>'
                    f'<h3>{e(p["title"])}</h3><p>{e(p.get("authors", ""))}</p>'
-                   f'<p class="pub-venue">{e(p.get("venue", ""))}</p>{link}</li>')
+                   f'<p class="pub-venue">{e(p.get("venue", ""))}</p>{award}{link}</li>')
     return '<ul class="pubs">' + "".join(out) + "</ul>"
 
 

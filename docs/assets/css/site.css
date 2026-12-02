@@ -208,6 +208,7 @@ a:hover{text-decoration-thickness:2px}
 .pub{background:var(--paper);border:1px solid var(--rule);border-radius:.5rem;padding:1.5rem}
 .pub-meta,.pub-venue{font-size:.875rem;color:var(--slate)}
 .pub h3{margin:.4rem 0 .6rem}
+.pub-award{display:inline-block;margin:.25rem 0 .9rem;padding:.2rem .7rem;border:1px solid #E9C4A3;border-radius:99px;background:#FFF8F2;color:var(--signal-ink);font-size:.875rem;font-weight:600}
 .person img{border-radius:.5rem;margin-bottom:1rem;aspect-ratio:1;object-fit:cover}
 .person-role{color:var(--slate);margin-top:.25rem}
 .facts{display:grid;gap:0}

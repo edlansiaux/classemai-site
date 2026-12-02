@@ -64,10 +64,12 @@
       "year": 2025,
       "type_en": "Conference paper",
       "type_fr": "Article de conférence",
-      "url": "https://dl.acm.org/doi/10.1145/3773276.3774289"
+      "url": "https://dl.acm.org/doi/10.1145/3773276.3774289",
+      "award_en": "Best Paper Award",
+      "award_fr": "Prix du meilleur article (Best Paper Award)"
     }
   ],
-  "_publications_help": "Add only real, verifiable references. Each item: {\"title\": \"\", \"authors\": \"\", \"venue\": \"\", \"year\": 2026, \"type_en\": \"Conference paper\", \"type_fr\": \"Article de conférence\", \"url\": \"https://doi.org/...\"}",
+  "_publications_help": "Add only real, verifiable references. Each item: {\"title\": \"\", \"authors\": \"\", \"venue\": \"\", \"year\": 2026, \"type_en\": \"Conference paper\", \"type_fr\": \"Article de conférence\", \"url\": \"https://doi.org/...\", \"award_en\": \"\", \"award_fr\": \"\"} (award is optional)",
   "team": [],
   "_team_help": "Each item: {\"name\": \"\", \"role_en\": \"\", \"role_fr\": \"\", \"bio_en\": \"\", \"bio_fr\": \"\", \"photo\": \"assets/img/team/xxx.jpg\"}. Photo and bio are optional."
 }
