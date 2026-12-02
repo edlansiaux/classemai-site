@@ -6,7 +6,7 @@
   "_form_endpoint_help": "Leave empty to open the visitor's e-mail client (mailto). Set to a form backend URL that accepts JSON POST (e.g. Formspree, Basin, your own endpoint) to receive submissions directly.",
   "social": {
     "x": "https://x.com/ClassemAI",
-    "linkedin": ""
+    "linkedin": "https://www.linkedin.com/company/112289783"
   },
   "legal": {
     "_help": "Only filled fields are printed on the legal page. Fill these once the company is registered.",

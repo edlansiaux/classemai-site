@@ -435,6 +435,7 @@ def render_body(lang, body):
     here = root + ("" if lang == "en" else "fr/")
     tokens = {
         "{{root}}": root, "{{here}}": here, "{{email}}": EMAIL,
+        "{{linkedin}}": e(CFG["social"].get("linkedin", "")),
         "{{hero_visual}}": hero_svg(lang), "{{mock_intake}}": mock_intake(lang),
         "{{mock_suggestion}}": mock_suggestion(lang), "{{form}}": form(lang, here),
         "{{regulatory}}": regulatory(lang), "{{publications}}": publications(lang),
