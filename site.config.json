@@ -1,0 +1,52 @@
+{
+  "_comment": "Single source of truth for everything that changes with the company's real status. Edit, then run: python3 build.py",
+
+  "base_url": "https://classemai.com",
+  "contact_email": "contact@classemai.com",
+
+  "form_endpoint": "",
+  "_form_endpoint_help": "Leave empty to open the visitor's e-mail client (mailto). Set to a form backend URL that accepts JSON POST (e.g. Formspree, Basin, your own endpoint) to receive submissions directly.",
+
+  "social": {
+    "x": "https://x.com/ClassemAI",
+    "linkedin": ""
+  },
+
+  "legal": {
+    "_help": "Only filled fields are printed on the legal page. Fill these once the company is registered.",
+    "publisher_name": "ClassemAI",
+    "status_en": "Company in the process of incorporation (France)",
+    "status_fr": "Société en cours de formation (France)",
+    "legal_form": "",
+    "share_capital": "",
+    "registration": "",
+    "vat": "",
+    "registered_office": "",
+    "publication_director": "",
+    "host_name": "GitHub, Inc. (GitHub Pages)",
+    "host_address": "88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA"
+  },
+
+  "regulatory": {
+    "_help": "Shown on the TriaVox page, the legal page and the footer. Rewrite when the regulatory status changes. Never state a certification that has not been granted.",
+    "updated": "2026-12",
+    "short_en": "TriaVox is under development. It is not CE marked and is not available for clinical use.",
+    "short_fr": "TriaVox est en cours de développement. Il ne dispose pas du marquage CE et n'est pas disponible pour un usage clinique.",
+    "long_en": [
+      "TriaVox is a clinical decision support software under development. It has not been CE marked under Regulation (EU) 2017/745 on medical devices and is not available for clinical use.",
+      "ClassemAI is preparing the conformity assessment that applies to medical device software, together with the obligations that Regulation (EU) 2024/1689 on artificial intelligence places on such systems. No certification date is announced.",
+      "Interfaces shown on this site are conceptual. Research results describe studies, not the performance of a marketed product."
+    ],
+    "long_fr": [
+      "TriaVox est un logiciel d'aide à la décision clinique en cours de développement. Il ne dispose pas du marquage CE au titre du règlement (UE) 2017/745 relatif aux dispositifs médicaux et n'est pas disponible pour un usage clinique.",
+      "ClassemAI prépare l'évaluation de conformité applicable aux logiciels dispositifs médicaux, ainsi que les obligations que le règlement (UE) 2024/1689 sur l'intelligence artificielle impose à ces systèmes. Aucune date de certification n'est annoncée.",
+      "Les interfaces présentées sur ce site sont conceptuelles. Les résultats de recherche décrivent des études, et non les performances d'un produit commercialisé."
+    ]
+  },
+
+  "publications": [],
+  "_publications_help": "Add only real, verifiable references. Each item: {\"title\": \"\", \"authors\": \"\", \"venue\": \"\", \"year\": 2026, \"type_en\": \"Conference paper\", \"type_fr\": \"Article de conférence\", \"url\": \"https://doi.org/...\"}",
+
+  "team": [],
+  "_team_help": "Each item: {\"name\": \"\", \"role_en\": \"\", \"role_fr\": \"\", \"bio_en\": \"\", \"bio_fr\": \"\", \"photo\": \"assets/img/team/xxx.jpg\"}. Photo and bio are optional."
+}
