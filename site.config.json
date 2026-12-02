@@ -67,6 +67,24 @@
       "url": "https://dl.acm.org/doi/10.1145/3773276.3774289",
       "award_en": "Best Paper Award",
       "award_fr": "Prix du meilleur article (Best Paper Award)"
+    },
+    {
+      "title": "Les biais de l'IA : enjeux et précautions pour une prise de décision éthique et fiable en santé",
+      "authors": "Lansiaux E",
+      "venue": "Médecine de Catastrophe - Urgences Collectives, 9(2):96-100. doi:10.1016/j.pxur.2025.02.001",
+      "year": 2025,
+      "type_en": "Journal article",
+      "type_fr": "Article de revue",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1279847925000163"
+    },
+    {
+      "title": "Navigating the landscape of medical triage: Unveiling the potential and challenges of large language models and beyond",
+      "authors": "Lansiaux E, Baron MA, Vromant A",
+      "venue": "The American Journal of Emergency Medicine, 78:224. doi:10.1016/j.ajem.2024.02.013",
+      "year": 2024,
+      "type_en": "Journal article",
+      "type_fr": "Article de revue",
+      "url": "https://doi.org/10.1016/j.ajem.2024.02.013"
     }
   ],
   "_publications_help": "Add only real, verifiable references. Each item: {\"title\": \"\", \"authors\": \"\", \"venue\": \"\", \"year\": 2026, \"type_en\": \"Conference paper\", \"type_fr\": \"Article de conférence\", \"url\": \"https://doi.org/...\", \"award_en\": \"\", \"award_fr\": \"\"} (award is optional)",
