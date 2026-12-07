@@ -58,6 +58,15 @@
       "url": "https://ieeexplore.ieee.org/document/11778059"
     },
     {
+      "title": "Noise Is Cheap, Truncation Is Not: Retraining-Free Compression and Edge Deployment of a Transformer-to-Gradient-Boosting Emergency Triage Model under a Non-Inferiority Rule",
+      "authors": "Berrajaa M, Balouek D, Hammadi S, Lansiaux E",
+      "venue": "arXiv:2612.04455 [cs.LG]",
+      "year": 2026,
+      "type_en": "Preprint, not peer reviewed",
+      "type_fr": "Prépublication, non évaluée par les pairs",
+      "url": "https://arxiv.org/abs/2612.04455"
+    },
+    {
       "title": "Development and Comparative Evaluation of Three Artificial Intelligence Models (NLP, LLM, JEPA) for Predicting Triage in Emergency Departments: A 7-Month Retrospective Proof-of-Concept: Triage Intelligent A l'Entrée des Urgences (TIAEU)",
       "authors": "Lansiaux E, Azzouz R, Chazard E, Vromant A, Wiel E",
       "venue": "Proceedings of the IEEE/ACM 12th International Conference on Big Data Computing, Applications and Technologies (BDCAT 2025), ACM, 2:1-2:10. doi:10.1145/3773276.3774289",
@@ -89,5 +98,35 @@
   ],
   "_publications_help": "Add only real, verifiable references. Each item: {\"title\": \"\", \"authors\": \"\", \"venue\": \"\", \"year\": 2026, \"type_en\": \"Conference paper\", \"type_fr\": \"Article de conférence\", \"url\": \"https://doi.org/...\", \"award_en\": \"\", \"award_fr\": \"\"} (award is optional)",
   "team": [],
-  "_team_help": "Each item: {\"name\": \"\", \"role_en\": \"\", \"role_fr\": \"\", \"bio_en\": \"\", \"bio_fr\": \"\", \"photo\": \"assets/img/team/xxx.jpg\"}. Photo and bio are optional."
+  "_team_help": "Each item: {\"name\": \"\", \"role_en\": \"\", \"role_fr\": \"\", \"bio_en\": \"\", \"bio_fr\": \"\", \"photo\": \"assets/img/team/xxx.jpg\"}. Photo and bio are optional.",
+  "presentations": [
+    {
+      "title": "Triage Intelligent À l'Entrée des Urgences (TIAEU)",
+      "event_en": "Urgences 2026",
+      "event_fr": "Urgences 2026",
+      "year": 2026,
+      "lang_en": "In French",
+      "lang_fr": "En français",
+      "url": "https://youtu.be/ws1o4czFdx8"
+    },
+    {
+      "title": "AI-enhanced Nurse Triage: revolutionizing the Emergency Room entry point",
+      "event_en": "EUSEM 2025, Vienna",
+      "event_fr": "EUSEM 2025, Vienne",
+      "year": 2025,
+      "lang_en": "In English",
+      "lang_fr": "En anglais",
+      "url": "https://youtu.be/iB0j0fKY_JU"
+    },
+    {
+      "title": "Réflexions autour du tri des patients en IOA : l'IA peut-elle remplacer l'IOA ?",
+      "event_en": "Urgences 2025",
+      "event_fr": "Urgences 2025",
+      "year": 2025,
+      "lang_en": "In French",
+      "lang_fr": "En français",
+      "url": "https://youtu.be/7gp7Po9Huak"
+    }
+  ],
+  "_presentations_help": "Each item: {\"title\": \"\", \"event_en\": \"\", \"event_fr\": \"\", \"year\": 2026, \"lang_en\": \"\", \"lang_fr\": \"\", \"url\": \"https://youtu.be/...\"}. Shown as links, never as an embedded player (no third-party cookies)."
 }

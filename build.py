@@ -88,6 +88,7 @@ T = {
         "hero_alt": "A spoken description, drawn as a sound wave, branches into five triage levels; one level is highlighted as the suggestion.",
         "pub_empty": "References to peer-reviewed work will be listed here as they are released by ClassemAI.",
         "pub_read": "Read the publication",
+        "pres_watch": "Watch on YouTube",
         "team_empty": "Founder and team profiles will be published here.",
         "e404_title": "Page not found", "e404_body": "The address may have changed. Start again from the home page.",
         "e404_cta": "Go to the home page",
@@ -146,6 +147,7 @@ T = {
         "hero_alt": "Une description orale, représentée par une onde sonore, se ramifie vers cinq niveaux de tri ; un niveau est mis en évidence comme proposition.",
         "pub_empty": "Les références des travaux évalués par les pairs seront listées ici au fur et à mesure de leur diffusion par ClassemAI.",
         "pub_read": "Lire la publication",
+        "pres_watch": "Voir sur YouTube",
         "team_empty": "Les profils des fondateurs et de l'équipe seront publiés ici.",
         "e404_title": "Page introuvable", "e404_body": "L'adresse a peut-être changé. Repartez de la page d'accueil.",
         "e404_cta": "Aller à la page d'accueil",
@@ -289,6 +291,16 @@ def publications(lang):
         out.append(f'<li class="pub"><p class="pub-meta">{e(p.get("type_" + lang, ""))}, {e(str(p.get("year", "")))}</p>'
                    f'<h3>{e(p["title"])}</h3><p>{e(p.get("authors", ""))}</p>'
                    f'<p class="pub-venue">{e(p.get("venue", ""))}</p>{award}{link}</li>')
+    return '<ul class="pubs">' + "".join(out) + "</ul>"
+
+
+def presentations(lang):
+    t, items = T[lang], CFG.get("presentations", [])
+    out = []
+    for p in items:
+        meta = ", ".join(x for x in (p.get("event_" + lang, ""), p.get("lang_" + lang, "")) if x)
+        out.append(f'<li class="pub"><p class="pub-meta">{e(meta)}</p><h3>{e(p["title"])}</h3>'
+                   f'<a href="{e(p["url"])}" rel="noopener">{e(t["pres_watch"])}</a></li>')
     return '<ul class="pubs">' + "".join(out) + "</ul>"
 
 
@@ -438,7 +450,7 @@ def render_body(lang, body):
         "{{linkedin}}": e(CFG["social"].get("linkedin", "")),
         "{{hero_visual}}": hero_svg(lang), "{{mock_intake}}": mock_intake(lang),
         "{{mock_suggestion}}": mock_suggestion(lang), "{{form}}": form(lang, here),
-        "{{regulatory}}": regulatory(lang), "{{publications}}": publications(lang),
+        "{{regulatory}}": regulatory(lang), "{{publications}}": publications(lang), "{{presentations}}": presentations(lang),
         "{{team}}": team(lang, root), "{{legal_identity}}": legal_identity(lang),
         "{{reg_short}}": e(CFG["regulatory"]["short_" + lang]),
     }
