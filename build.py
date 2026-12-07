@@ -477,6 +477,7 @@ def main():
         logo_classemai("#0E2A47").replace('class="logo-svg" ', "").replace(' aria-hidden="true" focusable="false"', ' aria-label="ClassemAI"'),
         encoding="utf-8")
     (OUT / ".nojekyll").write_text("")
+    (OUT / "CNAME").write_text(BASE.split("//", 1)[1] + "\n")
     pages = []
     for lang in LANGS:
         outdir = OUT if lang == "en" else OUT / "fr"
